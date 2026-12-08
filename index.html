@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
 </head>
 
 <body>
@@ -12,7 +13,7 @@
         <h1>Abhishek Kumar Sharma</h1>
         <p>Artificial intelligence and Data Science student |Aspiring Web Developer</p>
     </header>
-    <nav>
+    <nav id="navbar">
         <a href="#">About</a>
         <a href="#">Skills</a>
         <a href="#">Project</a>
@@ -34,33 +35,35 @@
         </ul>
 
     </section>
-    <section>
+    <section >
         <h1> My Project</h1>
-        <div>
+        <div id="sec">
+        <div class="card">
             <img src="./OIP.jfif" width="200" height="200" alt="college">
             <h2>College FAQ Chatbot</h2>
             <p>A chatbot that helps students find answers to common college-related questions</p>
         </div>
-        <div>
+        <div class="card">
             <img src="./OIP (1).jfif" width="200" height="200" alt="To-Do Application">
             <h2>To-Do Application</h2>
             <p>A simple task manager for adding and tracking daily tasks.</p>
         </div>
-        <div>
+        <div class="card">
             <img src="./OIP (2).jfif" width="200" height="200" alt="Portfolio">
             <h2>Personal Portfolio</h2>
             <p>This website introduces my background, skills and projects.</p>
+        </div>
         </div>
     </section>
     <h1>Contact Me</h1>
     <form action="">
         <label for="name">Name:</label>
-        <input type="text" id="name" name="name">
+        <input type="text" id="name" name="name" placeholder="Enter name">
         <label for="email" >Email:</label>
-        <input type="email" name="email" id="email">
+        <input type="email" name="email" id="email" placeholder="Enter Email">
         <label for="msg">Message</label>
-        <input type="text" name="msg" id="msg" >
-        <button>Send Message</button>
+        <input type="text" id="msg" name="msg">
+        <button id="btn">Send Message</button>
     </form>
     <footer>
         <p> 2026 Abhishek Kumar Sharma.All rights reserved</p>
