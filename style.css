@@ -205,4 +205,53 @@ footer a {
         padding: 18px;
     }
 }
+/* Dark Mode */
+body.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+body.dark-mode section,
+body.dark-mode form,
+body.dark-mode nav {
+    background-color: #242424;
+    color: white;
+}
+
+body.dark-mode section h1,
+body.dark-mode section h2 {
+    color: white;
+}
+
+body.dark-mode .card {
+    background-color: #333333;
+    color: white;
+}
+
+/* Theme Button */
+#themeToggle {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Email Error */
+#emailError {
+    font-size: 14px;
+}
+
+/* Back to Top */
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 18px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
 
